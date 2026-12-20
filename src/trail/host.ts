@@ -19,6 +19,18 @@ const REGION_FINE = 6;
 const REGION_COARSE = 3;
 const regionKeys = new Set(Object.values(CELL_REGION));
 
+export type ScopeBounds = [number, number, number, number];
+
+const SCOPE_BOUNDS: Record<string, ScopeBounds> = {
+  us: [-179.15, 18.91, -66.5, 71.39],
+  'us.lower48': [-125, 24.2, -66.5, 49.6],
+};
+
+/** Camera bounds for a named country or country subset such as `us.lower48`. */
+export function boundsForScope(scope: string): ScopeBounds | null {
+  return SCOPE_BOUNDS[scope] ?? null;
+}
+
 /** H3 id without trailing `f` padding. */
 export function compactH3CellId(cellId: string): string {
   const normalized = cellId.trim().toLowerCase();
