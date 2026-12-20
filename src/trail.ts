@@ -1,4 +1,4 @@
-export { compactH3CellId, expandH3CellId, outerScopeCell, regionForWaypoints } from './trail/host.js';
+export { boundsForScope, compactH3CellId, expandH3CellId, outerScopeCell, regionForWaypoints, type ScopeBounds } from './trail/host.js';
 export { decodeTrail, encodeTrail, trailFromBytes, trailToBytes, trailToUrl } from './trail/link.js';
 export { createTrail, readTrail, toWaypoints } from './trail/sources.js';
 export { encodingFromMapUrl, isMapUrl } from './trail/url.js';

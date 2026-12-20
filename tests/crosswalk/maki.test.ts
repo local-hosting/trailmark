@@ -13,6 +13,9 @@ describe('@local-hosting/trailmark/places maki crosswalk', () => {
     expect(MAKI_ICON_BY_SLUG.truck_stop).toBe('warehouse');
     expect(MAKI_ICON_BY_SLUG.charging_station).toBe('charging-station');
     expect(MAKI_ICON_BY_SLUG.city_hall).toBe('town-hall');
+    expect(MAKI_ICON_BY_SLUG.train_station).toBe('rail');
+    expect(MAKI_ICON_BY_SLUG.bus_stop).toBe('bus');
+    expect(MAKI_ICON_BY_SLUG.ferry_terminal).toBe('ferry');
   });
 
   it('resolves a slug or acronym and misses unknown types', () => {

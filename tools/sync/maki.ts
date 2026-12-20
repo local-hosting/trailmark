@@ -54,6 +54,7 @@ const ALIAS: Record<string, string> = {
   public_park: 'park',
   subway_station: 'rail-metro',
   theme_park: 'amusement-park',
+  ferry_terminal: 'ferry',
   train_station: 'rail',
   truck_stop: 'warehouse',
   university: 'college',

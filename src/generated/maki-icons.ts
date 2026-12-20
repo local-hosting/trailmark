@@ -26,6 +26,7 @@ export const MAKI_ICON_BY_SLUG = {
   'convenience_store': 'convenience',
   'embassy': 'embassy',
   'fast_food': 'fast-food',
+  'ferry_terminal': 'ferry',
   'fire_station': 'fire-station',
   'furniture_store': 'furniture',
   'gas_station': 'fuel',
